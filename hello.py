@@ -1,0 +1,16 @@
+import numpy as np
+x = np.matrix([[1, 2], [4, 5]])
+y = np.matrix([[7, 8], [9, 10]])
+print(x)
+print(y)
+print ("The element wise multiplication of matrix is : ")
+print (np.multiply(x,y))
+print ("The product of matrices is : ")
+print (np.dot(x,y))
+x = np.matrix([[1, 2], [4, 5]])
+y = np.matrix([[7, 8], [9, 10]])
+print ("The element wise addition of matrix is : ")
+print (np.add(x,y))
+print ("The element wise subtraction of matrix is : ")
+print (np.subtract(x,y))
+
